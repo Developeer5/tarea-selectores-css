@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Pseudoclases en Enlaces</title>
+
+<style>
+
+/* Estilo general para todos los links no visitados */
+
+a:link {
+color: navy;
+text-decoration: none;
+}
+
+/* Enlaces visitados */
+
+a:visited {
+color: gray;
+}
+
+/* Cuando se pasa el mouse sobre el enlace */
+
+a:hover {
+color: orange;
+text-decoration: underline;
+}
+
+/* Cuando el enlace tiene el foco */
+
+a:focus {
+outline: 2px dashed blue;
+}
+
+/* Cuando se hace clic sobre el enlace */
+
+a:active {
+color: red;
+}
+
+/* Segundo enlace */
+
+.llamativo:link {
+color: white;
+background-color: purple;
+padding: 8px 12px;
+border-radius: 6px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.llamativo:hover {
+background-color: hotpink;
+color: black;
+transform: scale(1.05);
+}
+
+.llamativo:active {
+background-color: darkred;
+color: white;
+}
+
+/* Tercer enlace personalizado */
+
+.personalizado:link{
+background-color: black;
+color: cyan;
+padding: 10px 15px;
+border: 2px solid cyan;
+border-radius: 10px;
+font-family: Arial;
+font-size: 18px;
+text-decoration: none;
+}
+
+.personalizado:hover{
+background-color: cyan;
+color: black;
+letter-spacing: 2px;
+transition: 0.4s;
+}
+
+.personalizado:active{
+background-color: darkblue;
+color: white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Pseudoclases en Enlaces</h2>
+
+<p>
+<a href="https://www.ejemplo1.com" target="_blank">
+Enlace básico
+</a>
+</p>
+
+<p>
+<a href="https://www.ejemplo2.com" class="llamativo" target="_blank">
+Enlace llamativo
+</a>
+</p>
+
+<p>
+<a href="https://www.mipagina.com" class="personalizado" target="_blank">
+Mi nombre es: Jeremys Palacios
+</a>
+</p>
+
+</body>
+
+</html>

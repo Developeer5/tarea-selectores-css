@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Galería Flexbox</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+h1{
+    text-align: center;
+}
+
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.galeria img{
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.galeria img:hover{
+    transform: scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Galería de Imágenes</h1>
+
+<div class="galeria">
+
+<img src="https://picsum.photos/id/1015/300/200">
+<img src="https://picsum.photos/id/1016/300/200">
+<img src="https://picsum.photos/id/1018/300/200">
+<img src="https://picsum.photos/id/1020/300/200">
+<img src="https://picsum.photos/id/1024/300/200">
+<img src="https://picsum.photos/id/1025/300/200">
+<img src="https://picsum.photos/id/1035/300/200">
+<img src="https://picsum.photos/id/1038/300/200">
+<img src="https://picsum.photos/id/1040/300/200">
+<img src="https://picsum.photos/id/1043/300/200">
+
+</div>
+
+</body>
+</html>

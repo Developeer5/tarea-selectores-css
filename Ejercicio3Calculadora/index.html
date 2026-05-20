@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+<body>
+
+    <style>
+    body{
+        font-family: Arial;
+        background-color: #f2f2f2;
+    }
+
+    .calculadora{
+        width: 260px;
+        margin: 50px auto;
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px gray;
+    }
+
+    .pantalla{
+        width: 100%;
+        height: 50px;
+        margin-bottom: 10px;
+        font-size: 24px;
+        text-align: right;
+    }
+
+    .boton{
+        width: 60px;
+        height: 60px;
+        float: left;
+        margin: 2px;
+        border: none;
+        background: #3498db;
+        color: white;
+        font-size: 20px;
+        border-radius: 5px;
+    }
+
+    .boton:hover{
+        background: #2980b9;
+    }
+
+    .clear{
+    clear: both;
+    }
+    </style>
+
+    <div class="calculadora">
+        <input type="text" class="pantalla">
+        <button class="boton">7</button>
+        <button class="boton">8</button>
+        <button class="boton">9</button>
+        <button class="boton">+</button>
+
+        <button class="boton">4</button>
+        <button class="boton">5</button>
+        <button class="boton">6</button>
+        <button class="boton">-</button>
+
+        <button class="boton">1</button>
+        <button class="boton">2</button>
+        <button class="boton">3</button>
+        <button class="boton">*</button>
+
+        <button class="boton">0</button>
+        <button class="boton">=</button>
+        <button class="boton">/</button>
+        <button class="boton">C</button>
+
+        <div class="clear"></div>
+    </div>
+</body>
+</html>
